@@ -1,0 +1,122 @@
+.contenedor-cuenta {
+    display: grid;
+    grid-template-columns: repeat(12, 1fr);
+    gap: 40px;
+    padding: 40px 0;
+}
+
+.perfil-usuario {
+    grid-column: 2 / span 3;
+    background-color: var(--fondo-tarjeta);
+    padding: 30px;
+    border-radius: 16px;
+    text-align: center;
+    height: fit-content;
+    position: sticky;
+    top: 40px;
+}
+
+.avatar {
+    width: 80px;
+    height: 80px;
+    background-color: var(--color-acento);
+    color: var(--texto-oscuro-contraste);
+    font-size: 32px;
+    font-weight: bold;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    margin: 0 auto 16px auto;
+}
+
+.perfil-usuario h2 {
+    color: var(--texto-blanco);
+    font-size: 22px;
+    margin-bottom: 6px;
+}
+
+.perfil-usuario .email {
+    color: var(--texto-gris);
+    font-size: 14px;
+    margin-bottom: 20px;
+}
+
+.rol-usuario {
+    background-color: rgba(0, 245, 175, 0.1);
+    color: var(--color-acento);
+    padding: 6px 14px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.mis-entradas {
+    grid-column: 6 / span 6;
+}
+
+.mis-entradas h2 {
+    color: var(--texto-blanco);
+    font-size: 28px;
+    margin-bottom: 24px;
+}
+
+.lista-tickets {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.ticket-item {
+    display: flex;
+    background-color: var(--fondo-tarjeta);
+    border-radius: 12px;
+    overflow: hidden;
+    border-left: 5px solid var(--color-acento);
+}
+
+.ticket-info {
+    flex: 1;
+    padding: 24px;
+}
+
+.ticket-info h3 {
+    color: var(--texto-blanco);
+    font-size: 18px;
+    margin-bottom: 8px;
+}
+
+.ticket-meta {
+    color: var(--texto-gris);
+    font-size: 14px;
+    margin-bottom: 12px;
+}
+
+.ticket-precio {
+    color: var(--color-acento);
+    font-weight: bold;
+    font-size: 15px;
+}
+
+.ticket-codigo {
+    width: 140px;
+    background-color: rgba(255, 255, 255, 0.03);
+    border-left: 2px dashed var(--borde-sutil);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 16px;
+}
+
+.codigo-qr {
+    color: var(--texto-gris);
+    font-size: 12px;
+    font-weight: bold;
+    margin-bottom: 8px;
+}
+
+.codigo-texto {
+    color: var(--texto-gris);
+    font-size: 11px;
+}

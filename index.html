@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="css/base.css">
+    <link rel="stylesheet" href="css/index.css">
+
+    <title>La Boletería</title>
+  </head>
+  <body>
+    <header class="header-principal">
+      <div class="header-logo">
+        <a href="index.html">La Boletería</a>
+      </div>
+
+      <div class="barra-busqueda">
+        <input type="text" placeholder="Buscar Eventos..." />
+      </div>
+
+      <nav class="header-nav">
+        <a href="explorar.html">Explorar</a>
+        <a href="#">Soporte</a>
+        <a href="cuenta.html" class="boton-cuenta">Mi Cuenta</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="banner-principal">
+        <div class="contenido-banner">
+          <h1>Pearl Jam: Tour 2026</h1>
+          <p>Viernes 27 de Noviembre - Estadio Nacional</p>
+          <a href="evento.html" class="boton-comprar" data-evento="pearl-jam">Comprar Entradas</a>
+        </div>
+      </section>
+
+      <section class="proximos-eventos">
+        <h2>Próximos Eventos</h2>
+
+        <div class="contenedor-tarjetas">
+          <article class="tarjeta-evento" data-evento="rey-leon" style="cursor: pointer;">
+            <img
+              src="img/rey-leon.jpg"
+              alt="Poster de El Rey León: Arlequin Teatro"
+            />
+            <span class="categoria-evento">Teatro</span>
+            <h3>El Rey León: Arlequin Teatro</h3>
+            <p class="fecha-evento">29 de julio</p>
+          </article>
+
+          <article class="tarjeta-evento" data-evento="circo-ucrania" style="cursor: pointer;">
+            <img
+              src="img/circo-ucrania.jpg"
+              alt="Poster de el Gran Circo de Ucrania"
+            />
+            <span class="categoria-evento">Circo</span>
+            <h3>El Gran Circo de Ucrania</h3>
+            <p class="fecha-evento">10 de julio - 16 de agosto</p>
+          </article>
+
+          <article class="tarjeta-evento" data-evento="feria-libro" style="cursor: pointer;">
+            <img src="img/feria-libro.jpg" alt="Poster de la 30° Feria del Libro de Lima"/>
+            <span class="categoria-evento">Otros</span>
+            <h3>30° Feria del Libro de Lima</h3>
+            <p class="fecha-evento">22 de julio - 06 de agosto</p>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <footer class="pie-pagina">
+      <div class="footer-marca">
+        <h2>La Boletería</h2>
+        <p>&copy; 2026 La Boletería. <br />Todos los derechos reservados</p>
+      </div>
+
+      <div class="footer-columna">
+        <h3>Categorías</h3>
+        <ul>
+          <li><a href="explorar.html#conciertos">Conciertos</a></li>
+          <li><a href="explorar.html#teatro">Teatro</a></li>
+          <li><a href="explorar.html#circo">Circo</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-columna">
+        <h3>Mi Cuenta</h3>
+        <ul>
+          <li><a href="#">Registrarse</a></li>
+          <li><a href="#">Iniciar Sesión</a></li>
+          <li><a href="cuenta.html">Mis Entradas</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-columna">
+        <h3>Enlaces Útiles</h3>
+        <ul>
+          <li><a href="#">Términos y Condiciones</a></li>
+          <li><a href="#">Política de Privacidad</a></li>
+          <li><a href="#">Soporte</a></li>
+        </ul>
+      </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+  </body>
+</html>

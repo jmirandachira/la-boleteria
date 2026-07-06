@@ -1,0 +1,59 @@
+.banner-principal {
+    display: grid;
+    grid-template-columns: repeat(12, 1fr);
+    align-items: center;
+    background-image:
+        linear-gradient(rgba(13, 17, 23, 0.8), rgba(13, 17, 23, 0.8)),
+        url(../img/banner-pearl-jam.jpg);
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    border-radius: 16px;
+    margin: 40px;
+    min-height: 400px;
+}
+
+.contenido-banner {
+    grid-column: 2 / span 6;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    padding-left: 20px;
+}
+
+.contenido-banner h1 {
+    color: var(--texto-blanco);
+    font-size: 42px;
+    margin: 0;
+}
+
+.contenido-banner p {
+    color: var(--texto-gris);
+    font-size: 18px;
+    margin: 0;
+}
+
+.boton-comprar {
+    display: inline-block;
+    background-color: var(--color-acento);
+    color: var(--texto-oscuro-contraste);
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 16px;
+    padding: 14px 28px;
+    border-radius: 50px;
+    text-align: center;
+}
+
+.proximos-eventos h2 {
+    color: var(--texto-blanco);
+    font-size: 28px;
+    margin: 40px 40px 20px 40px;
+}
+
+.contenedor-tarjetas {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+    margin: 0 40px 40px 40px;
+}

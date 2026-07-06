@@ -1,0 +1,72 @@
+.contenedor-detalle {
+    display: grid;
+    grid-template-columns: repeat(12, 1fr);
+    gap: 40px;
+    padding: 40px 0;
+}
+
+.info-evento {
+    grid-column: 2 / span 6;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.imagen-destacada {
+    width: 100%;
+    height: 400px;
+    object-fit: cover;
+    border-radius: 16px;
+}
+
+.info-evento h1 {
+    color: var(--texto-blanco);
+    font-size: 36px;
+    font-weight: bold;
+}
+
+.info-evento .descripcion {
+    color: var(--texto-gris);
+    font-size: 16px;
+    line-height: 1.8;
+}
+
+.panel-compra h3 {
+    color: var(--texto-blanco);
+    font-size: 24px;
+    margin-bottom: 12px;
+}
+
+.estado-evento {
+    display: inline-block;
+    color: var(--texto-oscuro-contraste);
+    background-color: var(--color-acento);
+    font-size: 12px;
+    text-transform: uppercase;
+    padding: 6px 12px;
+    border-radius: 6px;
+    margin-bottom: 24px;
+}
+
+.boton-inscribirse {
+    width: 100%;
+    background-color: var(--color-acento);
+    color: var(--texto-oscuro-contraste);
+    border: none;
+    outline: none;
+    padding: 16px;
+    border-radius: 50px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.boton-inscribirse:hover {
+    background-color: var(--texto-blanco);
+    transform: translateY(-2px);
+}
+
+.boton-inscribirse:active {
+    transform: translateY(0);
+}

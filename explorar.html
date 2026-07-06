@@ -1,0 +1,229 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="css/base.css" />
+    <link rel="stylesheet" href="css/explorar.css" />
+
+    <title>Explorar Eventos - La Boletería</title>
+  </head>
+  <body>
+    <header class="header-principal">
+      <div class="header-logo">
+        <a href="index.html">La Boletería</a>
+      </div>
+      <div class="barra-busqueda">
+        <input type="text" placeholder="Buscar Eventos..." />
+      </div>
+      <nav class="header-nav">
+        <a href="explorar.html">Explorar</a>
+        <a href="#">Soporte</a>
+        <a href="cuenta.html" class="boton-cuenta">Mi Cuenta</a>
+      </nav>
+    </header>
+
+    <nav class="barra-categorias">
+      <div class="contenedor-enlaces-categorias">
+        <a href="#conciertos">Conciertos</a>
+        <a href="#teatro">Teatro y Cultura</a>
+        <a href="#circo">Circo y Entretenimiento</a>
+      </div>
+    </nav>
+
+    <main>
+      <!-- conciertos -->
+      <section class="proximos-eventos" id="conciertos">
+        <h2>Conciertos</h2>
+        <div class="contenedor-tarjetas-catalogo">
+          <article
+            class="tarjeta-evento"
+            data-evento="pearl-jam"
+            style="cursor: pointer"
+          >
+            <img
+              src="img/pearl-jam-pinkpop92.jpg"
+              alt="Pearl Jam en vivo en el Festival Pinkpop 1992, formación original con Eddie Vedder"
+            />
+            <span class="categoria-evento">Conciertos</span>
+            <h3>Pearl Jam: Live at Pinkpop 1992</h3>
+            <p class="fecha-evento">08 de Junio de 1992</p>
+          </article>
+
+          <article
+            class="tarjeta-evento"
+            data-evento="nirvana"
+            style="cursor: pointer"
+          >
+            <img
+              src="img/nirvana-reading92.jpg"
+              alt="Nirvana con Kurt Cobain en el Festival de Reading 1992"
+            />
+            <span class="categoria-evento">Conciertos</span>
+            <h3>Nirvana: Live at Reading Festival</h3>
+            <p class="fecha-evento">30 de Agosto de 1992</p>
+          </article>
+
+          <article
+            class="tarjeta-evento"
+            data-evento="soundgarden"
+            style="cursor: pointer"
+          >
+            <img
+              src="img/soundgarden-lolla92.jpg"
+              alt="Soundgarden con Chris Cornell en el Festival Lollapalooza 1992"
+            />
+            <span class="categoria-evento">Conciertos</span>
+            <h3>Soundgarden: Lollapalooza Tour</h3>
+            <p class="fecha-evento">22 de Julio de 1992</p>
+          </article>
+
+          <article
+            class="tarjeta-evento"
+            data-evento="alice-in-chains"
+            style="cursor: pointer"
+          >
+            <img
+              src="img/alice-in-chains-moore90.jpg"
+              alt="Alice in Chains con Layne Staley en el Moore Theatre de Seattle"
+            />
+            <span class="categoria-evento">Conciertos</span>
+            <h3>Alice in Chains: Live at The Moore</h3>
+            <p class="fecha-evento">22 de Diciembre de 1990</p>
+          </article>
+
+          <article
+            class="tarjeta-evento"
+            data-evento="stp"
+            style="cursor: pointer"
+          >
+            <img
+              src="img/stp-chicago93.jpg"
+              alt="Stone Temple Pilots con Scott Weiland en el Chicago Theatre"
+            />
+            <span class="categoria-evento">Conciertos</span>
+            <h3>Stone Temple Pilots: Core Tour Live</h3>
+            <p class="fecha-evento">17 de Marzo de 1993</p>
+          </article>
+
+          <article
+            class="tarjeta-evento"
+            data-evento="audioslave"
+            style="cursor: margin"
+          >
+            <img
+              src="img/audioslave-cuba05.jpg"
+              alt="Audioslave con Chris Cornell en su histórico concierto al aire libre en La Habana, Cuba"
+            />
+            <span class="categoria-evento">Conciertos</span>
+            <h3>Audioslave: Live in Havana, Cuba</h3>
+            <p class="fecha-evento">06 de Mayo de 2005</p>
+          </article>
+        </div>
+      </section>
+
+      <!-- teatro y cultura -->
+      <section class="proximos-eventos" id="teatro">
+        <h2>Teatro y Cultura</h2>
+
+        <div class="contenedor-tarjetas-catalogo">
+          <article
+            class="tarjeta-evento"
+            data-evento="rey-leon"
+            style="cursor: pointer"
+          >
+            <img
+              src="img/rey-leon.jpg"
+              alt="Poster de El Rey León: Arlequin Teatro"
+            />
+            <span class="categoria-evento">Teatro</span>
+            <h3>El Rey León: Arlequin Teatro</h3>
+            <p class="fecha-evento">29 de Julio</p>
+          </article>
+
+          <article
+            class="tarjeta-evento"
+            data-evento="retablo"
+            style="cursor: pointer"
+          >
+            <img
+              src="img/folklore.jpg"
+              alt="Poster de Retablo Sinfónico del Elenco Nacional de Folklore"
+            />
+            <span class="categoria-evento">Teatro</span>
+            <h3>Retablo: Elenco Nacional de Folklore</h3>
+            <p class="fecha-evento">05 de Agosto</p>
+          </article>
+        </div>
+      </section>
+
+      <!-- circo y entretenimiento -->
+      <section class="proximos-eventos" id="circo">
+        <h2>Circo y Entretenimiento</h2>
+
+        <div class="contenedor-tarjetas-catalogo">
+          <article
+            class="tarjeta-evento"
+            data-evento="circo-ucrania"
+            style="cursor: pointer"
+          >
+            <img
+              src="img/circo-ucrania.jpg"
+              alt="Poster de El Gran Circo de Ucrania"
+            />
+            <span class="categoria-evento">Circo</span>
+            <h3>El Gran Circo de Ucrania</h3>
+            <p class="fecha-evento">10 de Julio - 16 de Agosto</p>
+          </article>
+
+          <article
+            class="tarjeta-evento"
+            data-evento="feria-libro"
+            style="cursor: pointer"
+          >
+            <img
+              src="img/feria-libro.jpg"
+              alt="Poster de la 30° Feria del Libro de Lima"
+            />
+            <span class="categoria-evento">Otros</span>
+            <h3>30° Feria del Libro de Lima</h3>
+            <p class="fecha-evento">22 de Julio - 06 de Agosto</p>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <footer class="pie-pagina">
+      <div class="footer-marca">
+        <h2>La Boletería</h2>
+        <p>&copy; 2026 La Boletería. <br />Todos los derechos reservados</p>
+      </div>
+      <div class="footer-columna">
+        <h3>Categorías</h3>
+        <ul>
+          <li><a href="explorar.html#conciertos">Conciertos</a></li>
+          <li><a href="explorar.html#teatro">Teatro</a></li>
+          <li><a href="explorar.html#circo">Circo</a></li>
+        </ul>
+      </div>
+      <div class="footer-columna">
+        <h3>Mi Cuenta</h3>
+        <ul>
+          <li><a href="#">Registrarse</a></li>
+          <li><a href="#">Iniciar Sesión</a></li>
+          <li><a href="cuenta.html">Mis Entradas</a></li>
+        </ul>
+      </div>
+      <div class="footer-columna">
+        <h3>Enlaces Útiles</h3>
+        <ul>
+          <li><a href="#">Términos y Condiciones</a></li>
+          <li><a href="#">Política de Privacidad</a></li>
+          <li><a href="#">Soporte</a></li>
+        </ul>
+      </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+  </body>
+</html>

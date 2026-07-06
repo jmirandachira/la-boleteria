@@ -1,0 +1,22 @@
+.proximos-eventos {
+    margin-bottom: 60px;
+    scroll-margin-top: 85px;
+}
+
+.proximos-eventos h2 {
+    color: var(--texto-blanco);
+    font-size: 28px;
+    margin: 40px 40px 20px 40px;
+}
+
+.contenedor-tarjetas-catalogo {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px;
+    margin: 0 40px 60px 40px;
+}
+
+.barra-categorias {
+    position: sticky;
+    top: 0;
+}
