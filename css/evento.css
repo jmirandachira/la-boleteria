@@ -12,6 +12,14 @@
     gap: 20px;
 }
 
+.panel-compra {
+    grid-column: 9 / span 3;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    padding-top: 10px;
+}
+
 .imagen-destacada {
     width: 100%;
     height: 400px;
@@ -38,10 +46,10 @@
 }
 
 .estado-evento {
-    display: inline-block;
     color: var(--texto-oscuro-contraste);
     background-color: var(--color-acento);
-    font-size: 12px;
+    font-size: 11px;
+    font-weight: bold;
     text-transform: uppercase;
     padding: 6px 12px;
     border-radius: 6px;
@@ -49,24 +57,19 @@
 }
 
 .boton-inscribirse {
-    width: 100%;
+    width: 160px;
     background-color: var(--color-acento);
     color: var(--texto-oscuro-contraste);
     border: none;
     outline: none;
-    padding: 16px;
+    padding: 12px;
     border-radius: 50px;
     font-size: 16px;
     font-weight: bold;
     cursor: pointer;
-    transition: background-color 0.3s ease, transform 0.2s ease;
+    transition: background-color 0.3s ease;
 }
 
 .boton-inscribirse:hover {
     background-color: var(--texto-blanco);
-    transform: translateY(-2px);
-}
-
-.boton-inscribirse:active {
-    transform: translateY(0);
 }

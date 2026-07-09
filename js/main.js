@@ -107,7 +107,7 @@ if (tituloPantalla) {
                 } else {
                     misEntradas.push(idGuardado);
                     localStorage.setItem("misEntradasGuardadas", JSON.stringify(misEntradas));
-                    alert("Inscripción lista! Puedes ver tus tickets en Mi CUenta.")
+                    alert("Inscripción lista! Puedes ver tus tickets en Mi Cuenta.")
                 }
             });
         }
@@ -149,6 +149,9 @@ if (listaTicketsContenedor) {
                                 Fecha del Show: Próximamente | Zona: General
                             </p>
                             <p class="ticket-precio">Pagado: ${datosEvento.precio}</p>
+                            <button class="boton-eliminar" onclick="eliminarTicket('${idEvento}')">
+                                Cancelar
+                            </button>
                         </div>
                         <div class="ticket-codigo">
                             <p class="codigo-texto">ID: #${iniciales}-${codigoFicticio}</p>
@@ -159,3 +162,10 @@ if (listaTicketsContenedor) {
         });
     }
 }
+
+window.eliminarTicket = function(idAEliminar) {
+    let entradasGuardadas = JSON.parse(localStorage.getItem("misEntradasGuardadas")) || [];
+    entradasGuardadas = entradasGuardadas.filter(id => id !== idAEliminar);
+    localStorage.setItem("misEntradasGuardadas", JSON.stringify(entradasGuardadas));
+    location.reload();
+};
